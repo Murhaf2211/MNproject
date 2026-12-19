@@ -758,3 +758,24 @@ strong {
 .footer-link:active {
   color: #555;
 }
+
+/* CTA form feedback (demo) */
+.form-status { font-size: 1.6rem; line-height: 1.5; color: #1e4620; }
+.form-status--error { color: #842029; }
+
+/* Language switcher + RTL */
+.lang-switch { display: flex; gap: 0.4rem; }
+.lang-switch button {
+  border: 1px solid #cf711f; background: transparent; color: #cf711f;
+  font: inherit; font-size: 1.4rem; font-weight: 600;
+  padding: 0.4rem 0.8rem; border-radius: 0.6rem; cursor: pointer;
+}
+.lang-switch button.lang-active { background: #cf711f; color: #fff; }
+html[dir="rtl"] body { text-align: right; }
+html[dir="rtl"] .main-nav-list { direction: rtl; }
+html[dir="rtl"] .margin-right-sm { margin-right: 0; margin-left: 1.6rem; }
+html[dir="rtl"] .delevery-text span { direction: ltr; unicode-bidi: embed; }
+.btn-mobile-nav { font-size: 2.8rem; line-height: 1; color: #333; background: none; border: none; cursor: pointer; }
+.nav-icon-close { display: none; }
+.nav-open .nav-icon-close { display: inline; }
+.nav-open .nav-icon-open { display: none; }

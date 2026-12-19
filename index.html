@@ -6,14 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Omnifood is an AI-powered food subscription that will make you eat healthy again, 365 days per year. It's tailored to your personal tastes and nutritional needs."
+      content="M&N Food is a food subscription concept that helps you eat healthy again, 365 days per year, tailored to your personal tastes and nutritional needs. Learning project (2022)."
     />
 
     <link rel="icon" href="img/favicon.ico" />
     <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
     <link rel="manifest" href="manifest.webmanifest" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -37,47 +35,39 @@
       </a>
       <nav class="main-nav">
         <ul class="main-nav-list">
-          <li><a class="main-nav-link" href="#how">How it works</a></li>
-          <li><a class="main-nav-link" href="#meals">Meals</a></li>
+          <li><a class="main-nav-link" href="#how" data-i18n="navHow">How it works</a></li>
+          <li><a class="main-nav-link" href="#meals" data-i18n="navMeals">Meals</a></li>
           <li>
-            <a class="main-nav-link" href="#test">Testimonials</a>
+            <a class="main-nav-link" href="#test" data-i18n="navTest">Testimonials</a>
           </li>
-          <li><a class="main-nav-link" href="#price">Pricing</a></li>
-          <li><a class="main-nav-link nav-cta" href="#cta">Try for free</a></li>
+          <li><a class="main-nav-link" href="#price" data-i18n="navPrice">Pricing</a></li>
+          <li><a class="main-nav-link nav-cta" href="#cta" data-i18n="navTry">Try for free</a></li>
         </ul>
       </nav>
-      <button class="btn-mobile-nav">
-        <ion-icon
-          class="icon-mobile-nav md hydrated"
-          name="menu-outline"
-          role="img"
-          aria-label="menu outline"
-        ></ion-icon>
-        <ion-icon
-          class="icon-mobile-nav md hydrated"
-          name="close-outline"
-          role="img"
-          aria-label="close outline"
-        ></ion-icon>
-      </button>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="de">DE</button>
+        <button type="button" data-lang="ar">AR</button>
+      </div>
+      <button class="btn-mobile-nav" aria-label="Menu"><span class="nav-icon-open" aria-hidden="true">☰</span><span class="nav-icon-close" aria-hidden="true">✕</span></button>
     </header>
 
     <main>
       <section class="section-hero">
         <div class="hero">
           <div class="hero-text-box">
-            <h1 class="heading-primary">
+            <h1 class="heading-primary" data-i18n="heroTitle">
               A healthy meal delivered to your door, every single day
             </h1>
-            <p class="hero-description">
+            <p class="hero-description" data-i18n="heroDesc">
               The smart 365-days-per-year food subscription that will make you
               eat healthy again. Tailored to your personal tastes and
               nutritional needs.
             </p>
-            <a href="#cta" class="btn btn--full margin-right-sm"
+            <a href="#cta" class="btn btn--full margin-right-sm" data-i18n="startEating"
               >Start eating well</a
             >
-            <a href="#how" class="btn btn--outline">Learn more &darr;</a>
+            <a href="#how" class="btn btn--outline" data-i18n="learnMore">Learn more &darr;</a>
             <div class="delivered-meals">
               <div class="delevered-imgs">
                 <img src="img/customer-1.jpg" alt="Customer photo" />
@@ -87,16 +77,16 @@
                 <img src="img/customer-5.jpg" alt="Customer photo" />
                 <img src="img/customer-6.jpg" alt="Customer photo" />
               </div>
-              <p class="delevery-text">
+              <p class="delevery-text" data-i18n="delivered">
                 <span>250,000+</span> meals delivered last year!
               </p>
             </div>
           </div>
           <div class="hero-img-box">
             <img
-              src="img/hero.png"
+              src="img/hero.webp" onerror="this.onerror=null;this.src='img/hero.png';"
               class="hero-img"
-              alt=" Women enjoying food, meals in storge containe,
+              alt=" Women enjoying food, meals in storage containers,
            and food bowls on a table"
             />
           </div>
@@ -104,15 +94,15 @@
       </section>
       <section class="section-featured">
         <div class="container">
-          <h2 class="heading-featured-in">As featured in</h2>
+          <h2 class="heading-featured-in" data-i18n="featured">As featured in</h2>
           <div class="logos">
             <img src="img/techcrunch.png" alt="techcrunch logo" />
-            <img src="img/business-insider.png" alt="business inside logo" />
+            <img src="img/business-insider.png" alt="Business Insider logo" />
             <img
               src="img/the-new-york-times.png"
               alt="the new york times logo"
             />
-            <img src="img/forbes.png" alt=forbes logo" />
+            <img src="img/forbes.png" alt="Forbes logo" />
             <img src="img/usa-today.png" alt="usa today logo" />
           </div>
         </div>
@@ -120,8 +110,8 @@
 
       <section class="section-how" id="how">
         <div class="container">
-          <span class="subheading">HOW IT WORKS</span>
-          <h2 class="heading-secondary">
+          <span class="subheading" data-i18n="subHow">HOW IT WORKS</span>
+          <h2 class="heading-secondary" data-i18n="howTitle">
             Your daily dose of health in 3 simple steps
           </h2>
         </div>
@@ -143,7 +133,7 @@
             <img
               src="img/app-screen-1.png"
               class="step-img"
-              alt="iPhone app perferences selction screen "
+              alt="iPhone app preferences selection screen "
             />
           </div>
 
@@ -186,14 +176,14 @@
 
       <section class="section-meals" id="meals">
         <div class="container text-cent">
-          <span class="subheading text-cent">MEALS</span>
-          <h2 class="heading-secondary">
+          <span class="subheading text-cent" data-i18n="subMeals">MEALS</span>
+          <h2 class="heading-secondary" data-i18n="mealsTitle">
             M&Nfood AI chooses from 5,000+ recipes
           </h2>
         </div>
         <div class="container grid grid--3-cols">
           <div class="meal">
-            <img src="img/meal-1.jpg" class="meal-img" alt="japanese Gyozes" />
+            <img src="img/meal-1.jpg" class="meal-img" alt="Japanese gyozas" />
             <div class="meal-content">
               <div class="meal-tags">
                 <span class="tag tag--vegetarian">VEGETARIAN</span>
@@ -298,15 +288,15 @@
 
       <section class="section-testimonials" id="test">
         <div class="testimonial-container">
-          <span class="subheading">TESTIMONIALS</span>
-          <h2 class="heading-secondary">Once you try it, you can't go back</h2>
+          <span class="subheading" data-i18n="subTest">TESTIMONIALS</span>
+          <h2 class="heading-secondary" data-i18n="testTitle">Once you try it, you can't go back</h2>
 
           <div class="testimoials">
             <figure class="testimonial">
               <img
                 src="img/dave.jpg"
                 class="testimonial-img"
-                alt="Photo of custumer Dave Bryson"
+                alt="Photo of customer Dave Bryson"
               />
               <blockquote class="testimonial-text">
                 Inexpensive, healthy and great-tasting meals, without even
@@ -318,7 +308,7 @@
               <img
                 src="img/ben.jpg"
                 class="testimonial-img"
-                alt="Photo of custumer Dave Bryson"
+                alt="Photo of customer Dave Bryson"
               />
               <blockquote class="testimonial-text">
                 The AI algorithm is crazy good, it chooses the right meals for
@@ -330,7 +320,7 @@
               <img
                 src="img/steve.jpg"
                 class="testimonial-img"
-                alt="Photo of custumer Dave Bryson"
+                alt="Photo of customer Dave Bryson"
               />
               <blockquote class="testimonial-text">
                 M&Nfood is a life saver! I just started a company, so there's no
@@ -342,7 +332,7 @@
               <img
                 src="img/hannah.jpg"
                 class="testimonial-img"
-                alt="Photo of custumer Dave Bryson"
+                alt="Photo of customer Dave Bryson"
               />
               <blockquote class="testimonial-text">
                 I got M&Nfood for the whole family, and it frees up so much
@@ -394,15 +384,15 @@
 
       <section class="section-pricing" id="price">
         <div class="container">
-          <span class="subheading">PRICING</span>
-          <h2 class="heading-secondary">
+          <span class="subheading" data-i18n="subPrice">PRICING</span>
+          <h2 class="heading-secondary" data-i18n="priceTitle">
             Eating well without breaking the bank
           </h2>
         </div>
         <div class="container grid grid--2-cols margin-bottom-sm">
           <div class="pricing-plan pricing-plan--starter">
             <header class="plan-header">
-              <p class="plan-name">STARTER</p>
+              <p class="plan-name" data-i18n="planStarter">STARTER</p>
               <p class="plan-price"><span>$</span>399</p>
               <p class="plan-text">per month. That's just $13 per meal!</p>
             </header>
@@ -425,12 +415,12 @@
               </li>
             </ul>
             <div class="plan-sing-up">
-              <a href="#" class="btn btn--full">Start eating well</a>
+              <a href="#" class="btn btn--full" data-i18n="startEating">Start eating well</a>
             </div>
           </div>
           <div class="pricing-plan pricing-plan--complete">
             <header class="plan-header">
-              <p class="plan-name">COMPLETE</p>
+              <p class="plan-name" data-i18n="planComplete">COMPLETE</p>
               <p class="plan-price"><span>$</span>649</p>
               <p class="plan-text">per month. That's just $11 per meal!</p>
             </header>
@@ -453,7 +443,7 @@
               </li>
             </ul>
             <div class="plan-sing-up">
-              <a href="#" class="btn btn--full">Start eating well</a>
+              <a href="#" class="btn btn--full" data-i18n="startEating">Start eating well</a>
             </div>
           </div>
         </div>
@@ -501,16 +491,16 @@
         <div class="container">
           <div class="cta">
             <div class="cta-text-box">
-              <h2 class="heading-secondary">Get your first meal for free!</h2>
-              <p class="cta-text">
+              <h2 class="heading-secondary" data-i18n="ctaTitle">Get your first meal for free!</h2>
+              <p class="cta-text" data-i18n="ctaText">
                 Healthy, tasty and hassle-free meals are waiting for you. Start
                 eating well today. You can cancel or pause anytime. And the
                 first meal is on us!
               </p>
 
-              <form class="cta-form" id="cta" action="#">
+              <form class="cta-form" id="cta" novalidate>
                 <div>
-                  <label for="full-name">Full Name</label>
+                  <label for="full-name" data-i18n="formName">Full Name</label>
                   <input
                     type="text"
                     name="name"
@@ -520,7 +510,7 @@
                   />
                 </div>
                 <div>
-                  <label for="email">Email adaress</label>
+                  <label for="email" data-i18n="formEmail">Email address</label>
                   <input
                     type="email"
                     name="email"
@@ -530,9 +520,9 @@
                   />
                 </div>
                 <div>
-                  <label for="select-where"> Where did you hear from us?</label>
+                  <label for="select-where" data-i18n="formWhere"> Where did you hear from us?</label>
                   <select id="select-where" required>
-                    <option value="">Please chosse one option:</option>
+                    <option value="" data-i18n="formChoose">Please choose one option:</option>
                     <option value="friends">Friends and family</option>
                     <option value="youtube">YouTube video</option>
                     <option value="podcast">Podcast</option>
@@ -540,7 +530,8 @@
                     <option value="others">Others</option>
                   </select>
                 </div>
-                <button class="btn">Sign up now</button>
+                <button class="btn" type="submit" data-i18n="formBtn">Sign up now</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
               </form>
             </div>
             <div
@@ -607,7 +598,7 @@
             <p>
               <a class="footer-link" href="tel:415-201-6370">415-201-6370</a
               ><br />
-              <a class="footer-link" href="mailto:hello@omnifood.com"
+              <a class="footer-link" href="mailto:hello@mnfood.com"
                 >hello@mnfood.com</a
               >
             </p>
